@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+*.pyo
+db.sqlite3
+db.sqlite3-journal
+
+# Django media/static files
+/media/
+staticfiles/
+static/
+assets/
+collected_static/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# PyCharm
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Testing and coverage
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+htmlcov/
+.coverage.*
+.cache
+
+# Migrations (optional)
+# Uncomment if you don’t want to track migration files
+# */migrations/*
+# !*/migrations/__init__.py
+
+# Node / frontend (if using React or other frontend)
+node_modules/
+build/
+dist/
+.next/
+out/
+
+# Backup and temp files
+*.bak
+*.swp
+*.tmp
+*.temp
+
+# Docker
+*.pid
+*.seed
+docker-compose.override.yml
